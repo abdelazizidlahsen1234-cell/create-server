@@ -1,0 +1,19 @@
+{
+  "name": "learn-node",
+  "version": "1.0.0",
+  "description": "learn node js",
+  "license": "ISC",
+  "author": "abdelaziz",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "start": "nodemon app"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "joi": "^18.1.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
